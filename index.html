@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAD — Architectural Footwear &amp; Performance Atelier</title>
+  <meta name="description" content="MAD is a modern architectural footwear house crafting limited-edition carbon-plated runners and sculpted court silhouettes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle editorial grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark" aria-label="MAD Home">
+        <span class="brand-word">MAD</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-tag">ATELIER // 01</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#film">Campaign Film</a>
+        <a href="#collection">Silhouettes</a>
+        <a href="#atelier">Atelier</a>
+        <a href="#engineering">Engineering</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-ghost" id="openAllocationBtn" type="button">
+          Private Drop
+        </button>
+        <button class="bag-pill" id="openBagBtn" type="button" aria-label="View reservation bag">
+          <span>Allocation</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: AI-Generated Product Campaign Video Showcase -->
+    <section class="hero" id="film" aria-label="MAD Series 01 Product Campaign Film">
+      <div class="hero-video-stage" id="heroStage">
+        <canvas id="heroVideoCanvas" width="1920" height="1080" aria-label="MAD footwear AI campaign product video"></canvas>
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <!-- Editorial Video HUD Overlay -->
+        <div class="hero-hud-top">
+          <div class="live-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>AI PRODUCT FILM // SERIES 01</span>
+          </div>
+          <div class="hud-meta mono">
+            <span id="sceneTimecode">00:00:00</span>
+            <span class="divider">/</span>
+            <span>24 FPS STUDIO RENDER</span>
+          </div>
+        </div>
+
+        <!-- Main Hero Typography -->
+        <div class="hero-content">
+          <p class="hero-eyebrow mono">DROP 01 · OBSIDIAN &amp; BASALT EDITION</p>
+          <h1 class="hero-title">
+            BUILT FOR<br />
+            <span class="outline-text">UNAPOLOGETIC</span><br />
+            MOTION.
+          </h1>
+          <p class="hero-subtitle">
+            Architectural silhouettes engineered with split carbon propulsion, ballistic knit, and raw brutalist geometry. Numbered batches of 250 pairs.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#collection" class="btn-primary">Explore Silhouettes</a>
+            <button class="btn-secondary" id="togglePlayBtn" type="button">
+              <span class="play-icon" id="playIcon" aria-hidden="true">❚❚</span>
+              <span id="playLabel">Pause Film</span>
+            </button>
+            <button class="btn-icon-pill" id="toggleAudioBtn" type="button" aria-label="Toggle ambient film audio">
+              <span id="audioIcon">♪</span>
+              <span id="audioLabel">Sound Off</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Film Chapter Scrubber -->
+        <div class="film-scrubber" role="group" aria-label="Campaign video chapters">
+          <button class="chapter-btn is-active" data-scene="0" type="button">
+            <span class="chapter-num mono">01</span>
+            <span class="chapter-meta">
+              <strong>MAD-01 OBSIDIAN</strong>
+              <small>Carbon Propulsion</small>
+            </span>
+            <span class="chapter-progress"><i data-progress="0"></i></span>
+          </button>
+          <button class="chapter-btn" data-scene="1" type="button">
+            <span class="chapter-num mono">02</span>
+            <span class="chapter-meta">
+              <strong>MAD-02 BASALT</strong>
+              <small>Monolith Court</small>
+            </span>
+            <span class="chapter-progress"><i data-progress="1"></i></span>
+          </button>
+          <button class="chapter-btn" data-scene="2" type="button">
+            <span class="chapter-num mono">03</span>
+            <span class="chapter-meta">
+              <strong>MAD-03 ATELIER</strong>
+              <small>Prototype Study</small>
+            </span>
+            <span class="chapter-progress"><i data-progress="2"></i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Ticker -->
+    <div class="spec-marquee" aria-hidden="true">
+      <div class="marquee-track mono">
+        <span>MAD FOOTWEAR HOUSE</span>
+        <span>•</span>
+        <span>248G CARBON CHASSIS</span>
+        <span>•</span>
+        <span>250 PAIRS PER EDITION</span>
+        <span>•</span>
+        <span>AI-DIRECTED CAMPAIGN REEL</span>
+        <span>•</span>
+        <span>HAND-LASTED PROTOTYPES</span>
+        <span>•</span>
+        <span>MAD FOOTWEAR HOUSE</span>
+        <span>•</span>
+        <span>248G CARBON CHASSIS</span>
+        <span>•</span>
+        <span>250 PAIRS PER EDITION</span>
+        <span>•</span>
+        <span>AI-DIRECTED CAMPAIGN REEL</span>
+        <span>•</span>
+        <span>HAND-LASTED PROTOTYPES</span>
+      </div>
+    </div>
+
+    <!-- COLLECTION SECTION -->
+    <section class="section collection-section" id="collection">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow mono">01 // ARCHIVE &amp; CURRENT DROP</p>
+            <h2 class="section-title">SIGNATURE SILHOUETTES</h2>
+          </div>
+          <p class="section-lead">
+            Three sculptural forms designed from raw carbon weave, technical mesh, and matte alabaster leather. Select any pair to inspect specs or reserve an allocation.
+          </p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Rendered cleanly in JS and also hydrated with crisp semantic fallback -->
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND PROFILE / ATELIER STORY -->
+    <section class="section atelier-section" id="atelier">
+      <div class="container atelier-grid">
+        <div class="atelier-media">
+          <div class="media-frame">
+            <img src="assets/mad-atelier.jpg" alt="MAD architectural footwear design table with carbon fiber sheets, metal lasts, and matte black sneaker prototype" loading="lazy" />
+            <div class="media-caption mono">
+              <span>STUDIO FLOOR · MILAN / TOKYO</span>
+              <span>BATCH 01-250</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="atelier-copy">
+          <p class="eyebrow mono">02 // THE HOUSE OF MAD</p>
+          <h2 class="section-title">MINIMAL FORM.<br />MAXIMAL TENSION.</h2>
+          <p class="body-copy">
+            Born between industrial architecture and track biomechanics, <strong>MAD</strong> strips footwear down to pure structural intent. No loud branding, no synthetic filler—only calibrated foam density, aerospace carbon weave, and hand-finished uppers.
+          </p>
+          <p class="body-copy muted">
+            Every release is produced in strictly numbered runs of 250 pairs. Each outsole carries its individual mold index and assembly timestamp.
+          </p>
+
+          <div class="stat-grid">
+            <div class="stat-card">
+              <span class="stat-val">248<small>g</small></span>
+              <span class="stat-label mono">SIZE EU 42 MASS</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-val">14.2<small>mm</small></span>
+              <span class="stat-label mono">CARBON STACK</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-val">250</span>
+              <span class="stat-label mono">PAIRS / DROP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ENGINEERING ANATOMY -->
+    <section class="section engineering-section" id="engineering">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow mono">03 // MATERIAL ARCHITECTURE</p>
+            <h2 class="section-title">ENGINEERED ANATOMY</h2>
+          </div>
+          <div class="anatomy-tabs" role="tablist" aria-label="Shoe engineering layers">
+            <button class="tab-btn is-active" data-layer="carbon" role="tab" aria-selected="true" type="button">01 Carbon Chassis</button>
+            <button class="tab-btn" data-layer="upper" role="tab" aria-selected="false" type="button">02 Ballistic Knit</button>
+            <button class="tab-btn" data-layer="sole" role="tab" aria-selected="false" type="button">03 Basalt Compound</button>
+          </div>
+        </div>
+
+        <div class="anatomy-stage">
+          <div class="anatomy-visual">
+            <img id="anatomyImage" src="assets/mad-obsidian.jpg" alt="MAD-01 Obsidian sneaker technical cutaway study" />
+            <div class="scan-line" aria-hidden="true"></div>
+            <div class="hotspot-tag mono" id="anatomyBadge">TORSION PLATE · 3K TWILL</div>
+          </div>
+
+          <div class="anatomy-details" id="anatomyDetails">
+            <span class="detail-code mono">SPEC // LAYER 01</span>
+            <h3 id="anatomyTitle">Split Carbon Propulsion Plate</h3>
+            <p id="anatomyDesc">
+              A dual-forked 3K aerospace carbon-fiber spine embedded directly beneath the midfoot delivers snappy forward energy return while keeping lateral landings planted on wet asphalt.
+            </p>
+            <ul class="spec-list" id="anatomySpecs">
+              <li><span>Tensile Modulus</span><strong>240 GPa</strong></li>
+              <li><span>Energy Return</span><strong>84.6%</strong></li>
+              <li><span>Heel-to-Toe Drop</span><strong>6.0 mm</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVATE DROP / NEWSLETTER CTA -->
+    <section class="section drop-section" id="drop">
+      <div class="container">
+        <div class="drop-card">
+          <div class="drop-copy">
+            <p class="eyebrow mono">04 // PRIVATE ALLOCATION</p>
+            <h2 class="section-title">REQUEST EARLY ACCESS</h2>
+            <p class="body-copy">
+              Series 01 pairs are allocated privately 48 hours prior to public release. Register your silhouette preference for direct studio dispatch.
+            </p>
+          </div>
+
+          <form class="drop-form" id="dropForm">
+            <div class="form-row">
+              <label class="sr-only" for="dropEmail">Email address</label>
+              <input id="dropEmail" type="email" placeholder="you@domain.com" required />
+              <label class="sr-only" for="dropModel">Preferred silhouette</label>
+              <select id="dropModel">
+                <option value="MAD-01 Obsidian">MAD-01 Obsidian ($340)</option>
+                <option value="MAD-02 Basalt">MAD-02 Basalt ($310)</option>
+                <option value="MAD-03 Atelier">MAD-03 Atelier ($420)</option>
+              </select>
+            </div>
+            <button class="btn-primary full-width" type="submit">Join Private Allocation</button>
+            <p class="form-feedback mono" id="dropFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-word">MAD</span>
+        <p class="muted">Architectural Footwear &amp; Performance Studio.<br />Milan · Tokyo · New York</p>
+      </div>
+      <div class="footer-cols mono">
+        <div>
+          <h4>SILHOUETTES</h4>
+          <a href="#collection">MAD-01 Obsidian</a>
+          <a href="#collection">MAD-02 Basalt</a>
+          <a href="#collection">MAD-03 Atelier</a>
+        </div>
+        <div>
+          <h4>HOUSE</h4>
+          <a href="#film">Campaign Film</a>
+          <a href="#atelier">Manifesto</a>
+          <a href="#engineering">Materials</a>
+        </div>
+        <div>
+          <h4>INQUIRIES</h4>
+          <a href="mailto:atelier@madfootwear.studio">atelier@madfootwear.studio</a>
+          <span>© 2026 MAD ATELIER</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT INSPECT MODAL -->
+  <div class="modal-backdrop" id="productModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close product details">✕</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="eyebrow mono" id="modalCode">MAD // 01</span>
+          <h3 id="modalTitle">MAD-01 Obsidian</h3>
+          <p class="modal-price" id="modalPrice">$340</p>
+          <p class="body-copy" id="modalDesc"></p>
+
+          <div class="size-selector">
+            <span class="mono size-label">SELECT SIZE (EU)</span>
+            <div class="size-grid" id="sizeGrid">
+              <button type="button" class="size-btn" data-size="40">40</button>
+              <button type="button" class="size-btn" data-size="41">41</button>
+              <button type="button" class="size-btn is-selected" data-size="42">42</button>
+              <button type="button" class="size-btn" data-size="43">43</button>
+              <button type="button" class="size-btn" data-size="44">44</button>
+              <button type="button" class="size-btn" data-size="45">45</button>
+            </div>
+          </div>
+
+          <button class="btn-primary full-width" id="reservePairBtn" type="button">
+            Reserve Pair for Drop 01
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALLOCATION BAG DRAWER -->
+  <aside class="drawer-backdrop" id="bagDrawer" hidden>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Reserved allocations">
+      <div class="drawer-header">
+        <div>
+          <p class="eyebrow mono">DROP 01 RESERVATION</p>
+          <h3>YOUR ALLOCATION</h3>
+        </div>
+        <button class="modal-close" id="closeBagBtn" type="button" aria-label="Close allocation drawer">✕</button>
+      </div>
+      <div class="drawer-items" id="bagItems"></div>
+      <div class="drawer-footer">
+        <div class="drawer-total">
+          <span class="mono">ESTIMATED TOTAL</span>
+          <strong id="bagTotal">$0</strong>
+        </div>
+        <button class="btn-primary full-width" id="checkoutBtn" type="button">Confirm Priority Hold</button>
+        <p class="form-feedback mono" id="bagFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
